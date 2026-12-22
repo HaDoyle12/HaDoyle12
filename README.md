@@ -1,12 +1,13 @@
 # Hunter Doyle
 
-Audit and Compliance Analyst I at GitHub (Microsoft), focused on AI governance and assurance, ISO management-system audits, and GRC automation. 10+ years across SaaS compliance, HRIS, and IT risk advisory.
+Senior Security Analyst at GitHub (Microsoft), focused on AI governance and assurance, ISO management-system audits, and GRC automation. 10+ years across SaaS compliance, HRIS, and IT risk advisory.
 
 ---
 
 ## Current Role
 
-### GitHub (Microsoft) — Audit and Compliance Analyst I (Remote, USA)
+### GitHub (Microsoft) — Senior Security Analyst (Remote, USA)
+Sep 2026 – Present · Promoted from Audit and Compliance Analyst I
 
 #### Core Responsibilities
 - **ISO/IEC 42001 coordination:** Serve as GitHub's main ISO/IEC 42001 coordinator for AI Management System certification.
