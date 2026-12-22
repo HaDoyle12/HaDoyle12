@@ -1,12 +1,21 @@
 # Hunter Doyle
 
-GRC Audit & Compliance Analyst at GitHub (Microsoft) focused on ISO management-system audits and AI governance. 10+ years across SaaS compliance, HRIS, and Big‑4 advisory.
+Audit and Compliance Analyst I at GitHub (Microsoft), focused on AI governance and assurance, ISO management-system audits, and GRC automation. 10+ years across SaaS compliance, HRIS, and IT risk advisory.
 
 ---
 
 ## Current Role
 
 ### GitHub (Microsoft) — Audit and Compliance Analyst I (Remote, USA)
+
+#### Core Responsibilities
+- **AI assurance (ISO/IEC 42001):** Support surveillance-audit readiness, map controls to evidence, and prepare management-review materials on AI risks, control performance, and corrective actions.
+- **AI assessment quality:** Review AI release assessments for evidence completeness and quality, and reconcile model inventory changes against AI system documentation.
+- **ISO/IEC 27001 and TISAX audits:** Coordinate audit readiness, including scoping, auditor onboarding, evidence requests in ZenGRC, control-owner walkthroughs, and follow-up on findings.
+- **Corrective actions:** Run weekly nonconformity reviews, route findings to owners, and track corrective actions through closure.
+- **Policy governance:** Coordinate annual policy and standards reviews and exception renewals, reconcile approvals, and track review dates.
+- **Security awareness:** Report training completion and follow up on remediation to support audit evidence.
+- **GRC automation:** Build and maintain workflows that refresh risk-register and findings dashboards and make evidence collection repeatable.
 
 #### Policy Lifecycle Management
 - Oversee the end-to-end lifecycle of policies, from development and approval to implementation and review.
@@ -95,16 +104,16 @@ GRC Audit & Compliance Analyst at GitHub (Microsoft) focused on ISO management-s
 
 ## AI & Automation Highlights
 
-Working at the intersection of audit, governance, and AI — both as the program owner inside GitHub and as a hands-on builder.
+Working at the intersection of audit, governance, and AI — both on GitHub's AI governance program and as a hands-on builder.
 
 #### AI Governance & Assurance (at GitHub)
-- **ISO 42001 (AIMS)** — Running point on GitHub's first-ever AI Management System audit-readiness epic. Building first-of-kind AI governance evidence, control mappings, and assessor narrative in partnership with the GitHub audit lead.
-- **AIUC-1 Gap Analysis** — Led gap analysis against the emerging AIUC-1 AI assurance framework, surfacing critical readiness gaps and translating findings into prioritized roadmap items.
-- **Quarterly AIMS Management Review** — Primary briefer; synthesize AI control posture, KPIs, risks, and corrective actions into executive-ready reporting.
-- **Cross-framework crosswalks** — Map ISO 42001 / AIUC-1 controls back to existing ISO 27001 and SOC evidence so AI-system owners aren't duplicating audit work.
+- **ISO/IEC 42001 (AIMS)** — Support GitHub's AI Management System audit program, including surveillance-audit readiness, AI governance evidence, control mappings, and assessor narrative, in partnership with the GitHub audit lead.
+- **AIUC-1 Gap Analysis** — Led a gap analysis against the emerging AIUC-1 AI assurance framework and translated findings into prioritized roadmap items.
+- **Quarterly AIMS Management Review** — Prepare management-review materials that synthesize AI control posture, KPIs, risks, and corrective actions for leadership.
+- **Cross-framework crosswalks** — Map ISO 42001 and AIUC-1 controls to existing ISO 27001 and SOC evidence to reduce duplicate audit requests for AI-system owners.
 
 #### AI Tinkering (personal)
-- Built and continuously refine a personal **Copilot CLI agent stack** — custom skills, MCP integrations across GitHub and M365 (Mail, Calendar, Teams, SharePoint, Word, Graph), and durable runbooks — to learn modern agent design patterns hands-on.
+- Build and refine a personal **Copilot CLI agent stack** — custom agent skills, tool integrations, and durable runbooks — to learn modern agent design patterns hands-on.
 - Maintain a per-session **lessons-learned + debrief loop** that captures hallucinations, scope drift, and prompt-injection patterns, then feeds them back as guardrails to harden the agent over time.
 - Secrets handling: macOS Keychain only — never in custom instructions, runbooks, or prompt context.
 
