@@ -9,7 +9,7 @@ Audit and Compliance Analyst I at GitHub (Microsoft), focused on AI governance a
 ### GitHub (Microsoft) — Audit and Compliance Analyst I (Remote, USA)
 
 #### Core Responsibilities
-- **ISO/IEC 42001 coordination:** Serve as GitHub's primary ISO/IEC 42001 coordinator for the AI Management System certification (announced March 2026) and ongoing surveillance audits.
+- **ISO/IEC 42001 coordination:** Serve as GitHub's main ISO/IEC 42001 coordinator for AI Management System certification.
 - **AI audit evidence and walkthroughs:** Collect certification evidence, present GitHub's AI management system work to auditors, walk auditors through the AI development process, and work with AI development leads to answer detailed auditor questions.
 - **AI management review:** Map controls to evidence and prepare management-review materials on AI risks, control performance, and corrective actions.
 - **AI assessment quality:** Review AI release assessments for evidence completeness and quality, and reconcile model inventory changes against AI system documentation.
@@ -112,7 +112,7 @@ Audit and Compliance Analyst I at GitHub (Microsoft), focused on AI governance a
 Working at the intersection of audit, governance, and AI — both as GitHub's ISO program coordinator and as a hands-on builder.
 
 #### AI Governance & Assurance (at GitHub)
-- **ISO/IEC 42001 (AIMS)** — Primary coordinator for GitHub's AI Management System certification and surveillance audits, covering AI governance evidence, control mappings, and assessor narrative, in partnership with the GitHub audit lead.
+- **ISO/IEC 42001 (AIMS)** — Main coordinator for GitHub's AI Management System certification, covering AI governance evidence, control mappings, and assessor narrative, in partnership with the GitHub audit lead.
 - **AIUC-1 Gap Analysis** — Led a gap analysis against the emerging AIUC-1 AI assurance framework and translated findings into prioritized roadmap items.
 - **Quarterly AIMS Management Review** — Prepare management-review materials that synthesize AI control posture, KPIs, risks, and corrective actions for leadership.
 - **Cross-framework crosswalks** — Map ISO 42001 and AIUC-1 controls to existing ISO 27001 and SOC evidence to reduce duplicate audit requests for AI-system owners.
