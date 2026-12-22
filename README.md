@@ -9,13 +9,18 @@ Audit and Compliance Analyst I at GitHub (Microsoft), focused on AI governance a
 ### GitHub (Microsoft) — Audit and Compliance Analyst I (Remote, USA)
 
 #### Core Responsibilities
-- **AI assurance (ISO/IEC 42001):** Support surveillance-audit readiness, map controls to evidence, and prepare management-review materials on AI risks, control performance, and corrective actions.
+- **ISO/IEC 42001 coordination:** Serve as GitHub's primary ISO/IEC 42001 coordinator for the AI Management System certification (announced March 2026) and ongoing surveillance audits.
+- **AI audit evidence and walkthroughs:** Collect certification evidence, present GitHub's AI management system work to auditors, walk auditors through the AI development process, and work with AI development leads to answer detailed auditor questions.
+- **AI management review:** Map controls to evidence and prepare management-review materials on AI risks, control performance, and corrective actions.
 - **AI assessment quality:** Review AI release assessments for evidence completeness and quality, and reconcile model inventory changes against AI system documentation.
 - **ISO/IEC 27001 and TISAX audits:** Coordinate audit readiness, including scoping, auditor onboarding, evidence requests in ZenGRC, control-owner walkthroughs, and follow-up on findings.
 - **Corrective actions:** Run weekly nonconformity reviews, route findings to owners, and track corrective actions through closure.
 - **Policy governance:** Coordinate annual policy and standards reviews and exception renewals, reconcile approvals, and track review dates.
 - **Security awareness:** Report training completion and follow up on remediation to support audit evidence.
 - **GRC automation:** Build and maintain workflows that refresh risk-register and findings dashboards and make evidence collection repeatable.
+
+#### Earlier GitHub Scope
+- **SOC 2 program:** Owned GitHub's SOC 2 program before moving to the ISO program, including mapping SOC 2 controls to NIST SP 800-53.
 
 #### Policy Lifecycle Management
 - Oversee the end-to-end lifecycle of policies, from development and approval to implementation and review.
@@ -104,10 +109,10 @@ Audit and Compliance Analyst I at GitHub (Microsoft), focused on AI governance a
 
 ## AI & Automation Highlights
 
-Working at the intersection of audit, governance, and AI — both on GitHub's AI governance program and as a hands-on builder.
+Working at the intersection of audit, governance, and AI — both as GitHub's ISO program coordinator and as a hands-on builder.
 
 #### AI Governance & Assurance (at GitHub)
-- **ISO/IEC 42001 (AIMS)** — Support GitHub's AI Management System audit program, including surveillance-audit readiness, AI governance evidence, control mappings, and assessor narrative, in partnership with the GitHub audit lead.
+- **ISO/IEC 42001 (AIMS)** — Primary coordinator for GitHub's AI Management System certification and surveillance audits, covering AI governance evidence, control mappings, and assessor narrative, in partnership with the GitHub audit lead.
 - **AIUC-1 Gap Analysis** — Led a gap analysis against the emerging AIUC-1 AI assurance framework and translated findings into prioritized roadmap items.
 - **Quarterly AIMS Management Review** — Prepare management-review materials that synthesize AI control posture, KPIs, risks, and corrective actions for leadership.
 - **Cross-framework crosswalks** — Map ISO 42001 and AIUC-1 controls to existing ISO 27001 and SOC evidence to reduce duplicate audit requests for AI-system owners.
